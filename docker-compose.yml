@@ -1,0 +1,15 @@
+services:
+
+  parser-api:
+    build: .
+
+    container_name: studyflow-parser
+
+    ports:
+      - "8080:8080"
+
+    volumes:
+      - .:/app
+      - ./uploads:/app/uploads
+
+    restart: unless-stopped
